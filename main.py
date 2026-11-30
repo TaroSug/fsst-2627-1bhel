@@ -16,3 +16,4 @@ while True:
     for event in events:
         if event.type == 256:
             exit()
+    # 4. Frame rendern
